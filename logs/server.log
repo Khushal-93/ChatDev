@@ -1,0 +1,29 @@
+2026-03-26 18:35:35,455 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8000
+2026-03-26 18:36:48,907 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8001
+2026-03-26 18:37:01,299 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:39:59,349 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:40:28,052 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:40:51,150 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8002
+2026-03-26 18:40:51,248 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:41:12,839 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:41:23,806 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:41:41,297 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8000
+2026-03-26 18:41:41,367 - watchfiles.main - INFO - 1 change detected
+{"timestamp": "2026-03-26 13:11:42.300353+00:00", "log_type": "request", "level": "INFO", "logger": "server", "message": "Incoming GET request to http://localhost:8000/favicon.ico", "correlation_id": "b119af67-6a1f-4a37-a9c7-51792ade76cc", "method": "GET", "url": "http://localhost:8000/favicon.ico", "path": "/favicon.ico", "query_params": {}, "client_host": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"}
+2026-03-26 18:41:42,300 - server - INFO - {"timestamp": "2026-03-26 13:11:42.300353+00:00", "log_type": "request", "level": "INFO", "logger": "server", "message": "Incoming GET request to http://localhost:8000/favicon.ico", "correlation_id": "b119af67-6a1f-4a37-a9c7-51792ade76cc", "method": "GET", "url": "http://localhost:8000/favicon.ico", "path": "/favicon.ico", "query_params": {}, "client_host": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"}
+{"timestamp": "2026-03-26 13:11:42.300353+00:00", "log_type": "response", "level": "INFO", "logger": "server", "message": "Response with status 404 in 0.001s", "correlation_id": "b119af67-6a1f-4a37-a9c7-51792ade76cc", "status_code": 404, "response_time": 0.0010399818420410156, "content_length": "22"}
+2026-03-26 18:41:42,301 - server - INFO - {"timestamp": "2026-03-26 13:11:42.300353+00:00", "log_type": "response", "level": "INFO", "logger": "server", "message": "Response with status 404 in 0.001s", "correlation_id": "b119af67-6a1f-4a37-a9c7-51792ade76cc", "status_code": 404, "response_time": 0.0010399818420410156, "content_length": "22"}
+2026-03-26 18:42:10,899 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:42:43,190 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:42:51,482 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8000
+2026-03-26 18:42:51,550 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:43:12,550 - watchfiles.main - INFO - 1 change detected
+{"timestamp": "2026-03-26 13:13:25.327787+00:00", "log_type": "request", "level": "INFO", "logger": "server", "message": "Incoming GET request to http://localhost:8000/", "correlation_id": "528aa24a-2a3f-471a-a475-1e0bb679048a", "method": "GET", "url": "http://localhost:8000/", "path": "/", "query_params": {}, "client_host": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"}
+2026-03-26 18:43:25,328 - server - INFO - {"timestamp": "2026-03-26 13:13:25.327787+00:00", "log_type": "request", "level": "INFO", "logger": "server", "message": "Incoming GET request to http://localhost:8000/", "correlation_id": "528aa24a-2a3f-471a-a475-1e0bb679048a", "method": "GET", "url": "http://localhost:8000/", "path": "/", "query_params": {}, "client_host": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"}
+{"timestamp": "2026-03-26 13:13:25.339566+00:00", "log_type": "response", "level": "INFO", "logger": "server", "message": "Response with status 404 in 0.001s", "correlation_id": "528aa24a-2a3f-471a-a475-1e0bb679048a", "status_code": 404, "response_time": 0.0010046958923339844, "content_length": "22"}
+2026-03-26 18:43:25,339 - server - INFO - {"timestamp": "2026-03-26 13:13:25.339566+00:00", "log_type": "response", "level": "INFO", "logger": "server", "message": "Response with status 404 in 0.001s", "correlation_id": "528aa24a-2a3f-471a-a475-1e0bb679048a", "status_code": 404, "response_time": 0.0010046958923339844, "content_length": "22"}
+2026-03-26 18:43:42,699 - watchfiles.main - INFO - 2 changes detected
+2026-03-26 18:46:19,493 - watchfiles.main - INFO - 3 changes detected
+2026-03-26 18:50:46,424 - watchfiles.main - INFO - 1 change detected
+2026-03-26 18:58:10,479 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8000
+2026-03-26 18:58:39,672 - __main__ - INFO - Starting DevAll Workflow Server on 0.0.0.0:8001
